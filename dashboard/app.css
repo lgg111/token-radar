@@ -32,7 +32,7 @@ a { color: var(--accent2); }
 .controls { display: flex; gap: 12px; align-items: end; flex-wrap: wrap; margin: 18px 0 12px; }
 .field { display: flex; flex-direction: column; gap: 4px; }
 .field label, .field .sub { font-size: 12px; color: var(--muted); }
-input[type="search"], select { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; font: inherit; min-width: 220px; }
+input[type="search"], select { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; font: inherit; min-width: 280px; }
 input[type="search"]:focus, select:focus, button:focus { outline: 2px solid var(--accent2); outline-offset: 1px; }
 .tabs { display: flex; gap: 6px; }
 .tabs button, .button { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font: inherit; cursor: pointer; }
